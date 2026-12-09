@@ -8,6 +8,7 @@ import { Reveal } from "./primitives/Reveal"
 import { SplitHeader } from "./primitives/SplitHeader"
 
 const assetPathPrefix = "/assets"
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`
 
 const CORNER_MARKS = [
   {
@@ -50,7 +51,7 @@ function PortraitSlot({
       <div className="relative flex h-[300px] w-full flex-col items-center justify-center overflow-hidden bg-lavender">
         {photo ? (
           <img
-            src={photo}
+            src={asset(photo)}
             alt={name ?? ""}
             loading="lazy"
             decoding="async"
@@ -99,8 +100,6 @@ function PortraitSlot({
 type PartnersContent = Edition["partners"]
 type Partner = PartnersContent["tiers"][number]["groups"][number]["partners"][number]
 type PartnerImage = NonNullable<Partner["images"]>[number]
-
-const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`
 
 /** Amber diamond from the sponsor board header. */
 function Diamond() {
