@@ -309,12 +309,40 @@ export default editionSchema.parse({
     label: "(08)  JUDGES & MENTORS",
     heading: { lead: "Judged by ", accent: "the people who build it." },
     placeholder: "NAME — TO BE ANNOUNCED",
-    // TODO(organizers): fill in judges and mentors.
     people: [
-      { name: null, photo: null },
-      { name: null, photo: null },
-      { name: null, photo: null },
-      { name: null, photo: null },
+      {
+        name: "Birodh Rijal",
+        title:
+          "Co-Founder and CEO at Integrated ICT Pvt. Ltd. | Leads teams and helps organizations with digital transformation, data science, AI and ML.",
+        photo: "/images/Judges/BirodhSir.png",
+        profile: "https://www.linkedin.com/in/birodhrijal/",
+      },
+      {
+        name: "Basanta Adhikari",
+        title:
+          "MarTech innovator, data analytics practitioner, business and finance in tech enthusiast, web development professional, and GitHub Campus Expert.",
+        photo: "/images/Judges/BasantDai.jpeg",
+        profile: "https://www.linkedin.com/in/basantaad817/",
+      },
+      {
+        name: "Prakash Datt Bhatt, PhD",
+        title:
+          "Assistant Professor and Head of the Department of Computer Science and Information Technology (CSIT) at Siddhanath Science Campus, Tribhuvan University, in Mahendranagar, Bhimdatta, Nepal.",
+        photo: "/images/Judges/PrakashSir.jpeg",
+        profile: "https://www.linkedin.com/in/prakash-datt-bhatt-phd-61047185/",
+      },
+      {
+        name: "Ashok Kumar Pant",
+        title: "CTO & Co-Founder at Anydone | Treeleaf.AI",
+        photo: "/images/Judges/AshokSir.jpg",
+        profile: "https://www.linkedin.com/in/asokpant/",
+      },
+      {
+        name: "Kritika Bhattarai",
+        title: "Web designer, tech enthusiast, and MBA student.",
+        photo: "/images/Judges/KritikaMam.jpeg",
+        profile: "https://www.linkedin.com/in/kritika817/",
+      },
     ],
   },
   // Mirrors "Footer/Sponsor footer — logos and role titles" in the INNEX 1.0 Social Posters Figma file.

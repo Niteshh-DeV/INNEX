@@ -210,6 +210,9 @@ html[data-booting] .animate-fade-up {
     opacity 0.7s var(--ease-luxe),
     transform 0.7s var(--ease-luxe);
 }
+.reveal.reveal-from-right {
+  transform: translate3d(32px, 0, 0);
+}
 .reveal.is-visible {
   opacity: 1;
   transform: none;
@@ -220,6 +223,9 @@ html[data-booting] .animate-fade-up {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+  .reveal.reveal-from-right {
+    transform: none;
   }
 
   .animate-caret,

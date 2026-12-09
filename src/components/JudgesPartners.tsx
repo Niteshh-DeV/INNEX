@@ -34,11 +34,15 @@ const CORNER_MARKS = [
 
 function PortraitSlot({
   name,
+  title,
   photo,
+  profile,
   placeholder,
 }: {
   name: string | null
+  title: string
   photo: string | null
+  profile: string
   placeholder: string
 }) {
   return (
@@ -48,6 +52,8 @@ function PortraitSlot({
           <img
             src={photo}
             alt={name ?? ""}
+            loading="lazy"
+            decoding="async"
             className="absolute inset-0 size-full object-cover"
           />
         ) : (
@@ -77,6 +83,15 @@ function PortraitSlot({
       <figcaption className="font-mono text-[11px] leading-[normal] tracking-[0.16em]">
         {name ?? placeholder}
       </figcaption>
+      <p className="text-sm leading-relaxed text-ink/75">{title}</p>
+      <a
+        href={profile}
+        target="_blank"
+        rel="noreferrer"
+        className="font-mono text-[10px] tracking-[0.12em] text-blue underline underline-offset-4"
+      >
+        LINKEDIN PROFILE
+      </a>
     </figure>
   )
 }
@@ -225,12 +240,14 @@ export function JudgesPartners() {
                 <AccentText text={judges.heading} accentClassName="text-blue" />
               </h2>
             </Reveal>
-            <div className="grid grid-cols-1 gap-5 min-[480px]:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-1 gap-5 min-[480px]:grid-cols-2 md:grid-cols-3 xl:grid-cols-5">
               {judges.people.map((person, index) => (
-                <Reveal key={index} index={index}>
+                <Reveal key={index} index={index} className="reveal-from-right">
                   <PortraitSlot
                     name={person.name}
+                    title={person.title}
                     photo={person.photo}
+                    profile={person.profile}
                     placeholder={judges.placeholder}
                   />
                 </Reveal>

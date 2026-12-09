@@ -182,7 +182,12 @@ export const editionSchema = z.object({
     heading: accentTextSchema,
     placeholder: z.string(),
     people: z.array(
-      z.object({ name: z.nullable(z.string()), photo: z.nullable(z.string()) }),
+      z.object({
+        name: z.nullable(z.string()),
+        title: z.string(),
+        photo: z.nullable(z.string()),
+        profile: z.url(),
+      }),
     ),
   }),
   partners: z.object({
