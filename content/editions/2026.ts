@@ -306,7 +306,7 @@ export default editionSchema.parse({
     ],
   },
   judges: {
-    label: "(08)  JUDGES & MENTORS",
+    label: "(08)  JUDGES",
     heading: { lead: "Judged by ", accent: "the people who build it." },
     placeholder: "NAME — TO BE ANNOUNCED",
     people: [
